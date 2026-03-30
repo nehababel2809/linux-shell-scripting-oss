@@ -1,4 +1,4 @@
-# Open Source Software Audit Project
+# 📦 Open Source Software Audit Project
 
 ## 👤 Student Details
 
@@ -10,71 +10,98 @@
 
 ## 💻 Chosen Software
 
-**Git (Distributed Version Control System)**
+### **Git (Distributed Version Control System)**
 
-Git is an open-source version control system used to track changes in source code during software development. It enables collaboration, version tracking, and efficient management of large projects.
+Git is an open-source distributed version control system used to track changes in source code during software development. It enables efficient collaboration, maintains version history, and supports large-scale project management.
 
 ---
 
 ## 📂 Project Structure
 
-This repository contains the following shell scripts:
+This repository consists of multiple shell scripts designed to demonstrate core Linux and open-source concepts:
+
+---
 
 ### 🔹 Script 1 — System Identity Report
 
-* Displays system information such as:
+* Displays system-level information:
 
   * Linux distribution
   * Kernel version
   * Logged-in user
   * System uptime
-  * Date and time
-* **Concepts used:** variables, command substitution, echo
+  * Current date and time
+
+* **Concepts Used:**
+  `variables`, `command substitution`, `echo`
 
 ---
 
 ### 🔹 Script 2 — FOSS Package Inspector
 
-* Checks whether a package (Git) is installed
-* Displays version and package details
-* Uses a case statement to describe software
-* **Concepts used:** if-else, case, dpkg
+* Verifies whether a package (Git) is installed
+
+* Displays version and package-related details
+
+* Uses a `case` statement to describe the software
+
+* **Concepts Used:**
+  `if-else`, `case`, `dpkg`
 
 ---
 
 ### 🔹 Script 3 — Disk and Permission Auditor
 
 * Audits important system directories
+
 * Displays:
 
   * Directory size
-  * Permissions and ownership
-* **Concepts used:** for loop, awk, du, ls
+  * Permissions
+  * Ownership details
+
+* **Concepts Used:**
+  `for loop`, `awk`, `du`, `ls`
 
 ---
 
 ### 🔹 Script 4 — Log File Analyzer
 
-* Reads a log file and counts occurrences of a keyword
-* Displays summary and last matching lines
-* **Concepts used:** while loop, grep, counters
+* Reads a log file and searches for a keyword
+
+* Displays:
+
+  * Total occurrences
+  * Last matching log entries
+
+* **Concepts Used:**
+  `while loop`, `grep`, `counters`
 
 ---
 
 ### 🔹 Script 5 — Open Source Manifesto Generator
 
-* Takes user input interactively
-* Generates a personalized manifesto
+* Accepts interactive user input
+
+* Generates a personalized open-source manifesto
+
 * Saves output to a `.txt` file
-* **Concepts used:** read, file handling, string formatting
+
+* **Concepts Used:**
+  `read`, `file handling`, `string formatting`
 
 ---
 
 ## ⚙️ Requirements
 
-* Linux environment (Ubuntu / WSL / Docker)
-* Bash shell
-* Basic Linux utilities (`grep`, `awk`, `du`, `ls`)
+* Linux Environment (Ubuntu / WSL / Docker)
+* Bash Shell
+* Basic Linux Utilities:
+
+  * `grep`
+  * `awk`
+  * `du`
+  * `ls`
 
 ---
 
@@ -86,7 +113,7 @@ This repository contains the following shell scripts:
 chmod +x *.sh
 ```
 
-### Step 2: Run scripts
+### Step 2: Execute scripts
 
 ```bash
 ./script1.sh
@@ -94,13 +121,13 @@ chmod +x *.sh
 ./script3.sh
 ```
 
-For Script 4:
+### Run Script 4 (with arguments)
 
 ```bash
 ./script4.sh /var/log/syslog error
 ```
 
-For Script 5:
+### Run Script 5
 
 ```bash
 ./script5.sh
@@ -108,27 +135,28 @@ For Script 5:
 
 ---
 
-## 📸 Notes
+## 📸 Additional Notes
 
-* All scripts were tested on a Linux environment
-* Screenshots of execution are included in the project report
-* Each script contains comments explaining its functionality
+* All scripts were tested in a Linux environment
+* Each script is well-commented for better understanding
 
 ---
 
 ## 📘 Learning Outcomes
 
-* Understanding of Linux commands and shell scripting
-* Practical knowledge of open-source tools
-* Experience with automation and system-level operations
-* Insight into open-source philosophy and collaboration
+* Strong understanding of Linux commands and shell scripting
+* Practical exposure to open-source tools and workflows
+* Hands-on experience with automation and system-level operations
+* Better understanding of open-source philosophy and collaboration
 
 ---
 
 ## 🔗 GitHub Repository
-https://github.com/nehababel2809/linux-shell-scripting-oss
+
+👉 https://github.com/nehababel2809/linux-shell-scripting-oss
+
 ---
 
 ## 📄 License
 
-This project is created for academic purposes as part of the Open Source Software course.
+This project is developed for academic purposes as part of the Open Source Software course.
