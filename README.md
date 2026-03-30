@@ -126,9 +126,7 @@ For Script 5:
 ---
 
 ## 🔗 GitHub Repository
-
-[Paste your GitHub repo link here]
-
+https://github.com/nehababel2809/linux-shell-scripting-oss
 ---
 
 ## 📄 License
